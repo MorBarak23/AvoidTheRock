@@ -1,4 +1,4 @@
-# 🏁 Android Game - Car Survival Racing Challenge 🏎️
+# Android Game - Car Survival Racing Challenge
 
 A classic Android survival racing game written in Kotlin.
 The goal is simple: dodge obstacles, survive as long as possible, maximize your score and break records !
@@ -13,7 +13,7 @@ This project integrates various elements such as:
 
 ---
 
-## 🎮 Game Objective
+## Game Objective
 The player controls a vehicle driving in the desert that filled with obstacles (rocks and coins).
 
 The objective is to dodge these obstacles by switching lanes and accumulating the highest possible score without crashing.
@@ -21,25 +21,25 @@ In addition, the user can improve his score during the game by collect coins tha
 
 ---
 
-## 🗝️ Key Features
+## Key Features
 
-### 🕹️ Control Modes
+### Control Modes
 The game offers two distinct control modes, selectable via the settings:
 * **Manual Mode (Buttons):** Control the vehicle using on-screen arrow buttons (Left/Right).
 * **Sensor Mode:** Control the vehicle using the device's Accelerometer.  
 Tilting the phone right or left moves the vehicle accordingly (includes a stabilization mechanism to prevent jitter).
 
-### 🏆 Difficulty Modes
+### Difficulty Modes
 * **Normal Mode:** A slower pace suitable for beginners.
 * **Fast Mode:** The vehicle and obstacles move at an increased speed for a real challenge.
 
-### 🥇 Location-Based Leaderboard (LBS)
+### Location-Based Leaderboard (LBS)
 The game tracks not only the score but also the geographical location where the record was achieved !
 * **Top 10 High Scores:** Persists the top 10 results using `SharedPreferences` and `GSON` to manage the data.
 * **Google Maps Integration:** The records screen features an embedded interactive map.
 * **Smart Zoom:** Clicking on a specific row in the high scores table (Player Name or Score) instantly zooms the map camera to the exact location where that specific record was set.
 
-### 🔊 User Experience (UX) & Audio
+### User Experience (UX) & Audio
 * **Background Music:** looped music track accompanying the game while in the lobby.
 * **Sound Effects (SFX):** Realistic crash sound effects upon collision & start and game over sounds.
 * **Animations:** Smooth transitions between activities and smooth vehicle movements.
@@ -47,7 +47,7 @@ The game tracks not only the score but also the geographical location where the 
 
 ---
 
-## 📱 App Activities
+## App Activities
 
 The application consists of several connected activities:
 
@@ -58,7 +58,7 @@ The application consists of several connected activities:
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 * **Language:** Kotlin
 * **UI:** XML Layouts, Material Design, ViewBinding, SVG Icons
@@ -69,7 +69,7 @@ The application consists of several connected activities:
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 <p align="center">
   <img src="Screenshots/avoid_the_rocks_menu.png" width="390" title="Menu Screen">
@@ -87,5 +87,5 @@ The application consists of several connected activities:
 
 ---
 
-### 👨‍💻 Developed by
+### Developed by
 **Mor Barak**
